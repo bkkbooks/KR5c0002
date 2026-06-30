@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0002/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0002/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上玄靈斗姆大聖元君本命延生心經
+  date: '2015-08-29 00:16:31.894020'
+  source:
+    repository: kanripo
+    path: KR5c0002
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0002_000-HFL.yaml, hash: 'sha256:c4365d29b4e104b22b461fcaa4bef6ceffcf050d6049e235f143a64bf8180439'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0002_000-HFL.markers.yaml, hash: 'sha256:05c49c0ad2b4dbf37d02edc1b502db21efce476ec00919708562e5c4a2de7b0b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0002_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 55
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:066e2efa9f9212499855c77140fd70430ad459322234d13eeb026f9f2370e388
